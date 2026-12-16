@@ -29,7 +29,7 @@ export default async function Work({ params }: { params: Promise<{ slug: string 
       <header className="mx-auto max-w-7xl px-5 pb-12 pt-20 md:px-10 md:pt-32">
         <p className="eyebrow text-rimu">No. {w.no} · {w.material}</p>
         <h1 className="mt-5 text-[clamp(2.75rem,7vw,6rem)]">{w.title}</h1>
-        {w.reo && <p className="mt-3 text-xl text-stone"><Reo>{w.reo}</Reo></p>}
+        {w.reo && w.reo !== w.title && <p className="mt-3 text-xl text-stone"><Reo>{w.reo}</Reo></p>}
         <div className="mt-10 max-w-2xl space-y-5 text-lg text-bone">{w.body.map((p, k) => <p key={k}>{p}</p>)}</div>
       </header>
       <div className="mx-auto max-w-7xl space-y-16 px-5 pb-24 md:space-y-24 md:px-10">

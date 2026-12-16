@@ -3,7 +3,8 @@ import { site } from "@/content/site";
 
 export function pageMeta(title: string, description: string, path: string, ogTitle?: string, ogDescription?: string): Metadata {
   return {
-    title, description,
+    // Titles that already name Murray skip the layout's "— Murray Waikato" suffix.
+    title: title.includes(site.name) ? { absolute: title } : title, description,
     alternates: { canonical: path },
     openGraph: {
       title: ogTitle ?? title, description: ogDescription ?? description, url: path, type: "website", locale: "en_NZ",
