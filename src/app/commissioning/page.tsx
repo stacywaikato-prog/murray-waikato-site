@@ -41,7 +41,7 @@ export default function Commissioning() {
         </div>
       </section>
       <section className="mx-auto max-w-3xl px-5 py-24 text-center">
-        <Link href="/contact/" className="inline-block bg-kokowai px-10 py-4 text-sm font-medium text-parchment">Make an enquiry</Link>
+        <Link href="/contact/" className="inline-block bg-kokowai px-10 py-4 text-sm font-medium text-parchment transition-colors hover:bg-kokowai-deep">Make an enquiry</Link>
         <p className="mt-6 text-stone">or call <a className="text-parchment underline decoration-rimu underline-offset-4" href={site.phoneHref}>{site.phone}</a></p>
       </section>
     </>

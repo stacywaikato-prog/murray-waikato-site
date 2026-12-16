@@ -60,9 +60,9 @@ export function GalleryGrid() {
             </div>
             <p className="max-w-xl text-center text-sm text-bone"><span className="eyebrow block text-rimu">{meta[current].title}</span>{meta[current].caption}</p>
             <div className="flex gap-3">
-              <button type="button" onClick={() => step(-1)} className="min-h-11 min-w-11 border border-stone px-4">←<span className="sr-only"> Previous</span></button>
-              <button type="button" onClick={close} className="min-h-11 border border-stone px-6 text-sm">Close</button>
-              <button type="button" onClick={() => step(1)} className="min-h-11 min-w-11 border border-stone px-4">→<span className="sr-only"> Next</span></button>
+              <button type="button" onClick={() => step(-1)} className="flex min-h-11 min-w-11 items-center justify-center border border-stone px-4 transition-colors hover:border-parchment"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6" /></svg><span className="sr-only">Previous</span></button>
+              <button type="button" onClick={close} className="min-h-11 border border-stone px-6 text-sm transition-colors hover:border-parchment">Close</button>
+              <button type="button" onClick={() => step(1)} className="flex min-h-11 min-w-11 items-center justify-center border border-stone px-4 transition-colors hover:border-parchment"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6" /></svg><span className="sr-only">Next</span></button>
             </div>
           </div>
         )}

@@ -1,10 +1,18 @@
 "use client";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { nav, site } from "@/content/site";
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const toggle = useRef<HTMLButtonElement>(null);
+  // Escape closes the mobile menu and returns focus to its button.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") { setOpen(false); toggle.current?.focus(); } };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
   return (
     <header className="fixed inset-x-0 top-0 z-40 bg-ink/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 md:px-10">
@@ -19,8 +27,8 @@ export function Header() {
           </ul>
         </nav>
         <div className="flex items-center gap-1 lg:hidden">
-        <Link href="/contact/" onClick={() => setOpen(false)} className="bg-kokowai px-4 py-2 text-sm font-medium text-parchment">Enquire</Link>
-        <button type="button" aria-expanded={open} aria-controls="mobile-nav" onClick={() => setOpen(!open)}
+        <Link href="/contact/" onClick={() => setOpen(false)} className="flex min-h-11 items-center bg-kokowai px-4 text-sm font-medium text-parchment transition-colors hover:bg-kokowai-deep">Enquire</Link>
+        <button ref={toggle} type="button" aria-expanded={open} aria-controls="mobile-nav" onClick={() => setOpen(!open)}
           className="-mr-2 flex h-11 w-11 items-center justify-center lg:hidden">
           <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

@@ -4,7 +4,7 @@ import { Reo } from "./Reo";
 
 export function Footer() {
   return (
-    <footer className="border-t border-ash bg-ink pb-24 pt-16 md:pb-16">
+    <footer className="border-t border-ash bg-ink pb-16 pt-16">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 md:grid-cols-3 md:px-10">
         <div>
           <p className="display text-2xl">Murray Waikato</p>

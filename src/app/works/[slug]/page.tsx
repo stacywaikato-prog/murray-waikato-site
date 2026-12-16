@@ -53,9 +53,9 @@ export default async function Work({ params }: { params: Promise<{ slug: string 
         )}
       </div>
       <nav aria-label="Next work" className="border-t border-ash">
-        <Link href={`/works/${next.slug}/`} className="mx-auto flex max-w-7xl items-center justify-between px-5 py-14 md:px-10">
+        <Link href={`/works/${next.slug}/`} className="group mx-auto flex max-w-7xl items-center justify-between px-5 py-14 md:px-10">
           <span><span className="eyebrow block text-stone">Next</span><span className="display text-3xl md:text-5xl">{next.title}</span></span>
-          <span aria-hidden="true" className="text-3xl text-rimu">→</span>
+          <span aria-hidden="true" className="text-rimu transition-transform duration-300 group-hover:translate-x-2"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.25"><path d="M4 12h16M14 6l6 6-6 6" /></svg></span>
         </Link>
       </nav>
     </article>

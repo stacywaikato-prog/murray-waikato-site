@@ -28,7 +28,7 @@ export default function Home() {
           <div className="relative mx-auto flex max-w-7xl flex-col justify-center px-5 pb-14 md:min-h-[calc(100svh-4rem)] md:px-10 md:py-16">
             <div className="rise -mt-16 md:mt-0 md:max-w-[38rem]">
               <p className="eyebrow text-rimu">Contemporary artist</p>
-              <h1 className="mt-6 text-[clamp(2.75rem,7.5vw,6.25rem)]"><Reo>Whakairo</Reo> from <Reo>Te&nbsp;Teko</Reo>.</h1>
+              <h1 className="mt-6 text-[clamp(2.75rem,7.5vw,6rem)]"><Reo>Whakairo</Reo> from <Reo>Te&nbsp;Teko</Reo>.</h1>
               <p className="mt-8 max-w-md text-lg text-bone">
                 Murray Waikato carves timber and pounamu in the knowledge of Ngāti Awa ki Rangitaiki, the work of more than twenty years.
               </p>
@@ -152,13 +152,13 @@ export default function Home() {
       </section>
 
       {/* ENQUIRY CTA */}
-      <section className="bg-kokowai">
+      <section className="on-accent bg-kokowai">
         <div className="mx-auto max-w-5xl px-5 py-24 text-center md:py-32">
           <h2 className="text-4xl md:text-6xl">Marae, whānau, organisation or collaboration.</h2>
           <p className="mx-auto mt-6 max-w-xl text-parchment">Tell Murray who the work is for, where it will live and when you need it.</p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
-            <Link href="/contact/" className="bg-parchment px-8 py-4 text-sm font-medium text-ink">Make an enquiry</Link>
-            <a href={site.phoneHref} className="border border-parchment px-8 py-4 text-sm text-parchment">{site.phone}</a>
+            <Link href="/contact/" className="bg-parchment px-8 py-4 text-sm font-medium text-ink transition-colors hover:bg-bone">Make an enquiry</Link>
+            <a href={site.phoneHref} className="border border-parchment px-8 py-4 text-sm text-parchment transition-colors hover:bg-parchment hover:text-kokowai">{site.phone}</a>
           </div>
         </div>
       </section>

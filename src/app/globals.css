@@ -15,6 +15,7 @@
   --color-umber: #5a5346;   /* muted text on parchment: 6:1 */
   --color-rimu: #c7782f;    /* accent on dark: 5.6:1 on ink */
   --color-kokowai: #a8482a; /* accent on parchment: 4.7:1 */
+  --color-kokowai-deep: #93391d; /* hover for kokowai buttons */
   --color-pounamu: #3e5f43;
   --font-display: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -24,8 +25,14 @@ html { -webkit-text-size-adjust: 100%; }
 body { background: var(--color-ink); color: var(--color-parchment); font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.7; }
 h1, h2, h3, .display { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.025em; line-height: 1.08; }
 h1 { letter-spacing: -0.035em; line-height: 1.02; }
+h1, h2, h3, blockquote { text-wrap: balance; }
+p, li, figcaption, dd { text-wrap: pretty; }
+html { accent-color: var(--color-rimu); scrollbar-color: var(--color-ash) var(--color-ink); }
+::selection { background: var(--color-rimu); color: var(--color-ink); }
+input, textarea { caret-color: var(--color-rimu); }
 :focus-visible { outline: 2px solid var(--color-rimu); outline-offset: 3px; }
 .on-light :focus-visible { outline-color: var(--color-kokowai); }
+.on-accent :focus-visible { outline-color: var(--color-parchment); }
 .eyebrow { font-size: .75rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 500; }
 .rise { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
